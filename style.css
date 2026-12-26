@@ -152,7 +152,7 @@ button {
 
 button img {
     position: absolute;
-    left: 70px;
+    left: 90px;
     top: 50%;
     transform: translateY(-50%);
     object-fit: contain;
@@ -252,10 +252,11 @@ footer {
     }
 
     button img {
-        left: 20px;
+        left: 40px;
     }
 
     footer{
+        font-size: 12px;
         padding: 20px;
     }
 }
